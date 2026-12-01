@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Recorded data and generated reports (keep real participant data out of git)
+data/*
+!data/sample/
+reports/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
