@@ -8,8 +8,6 @@ It was built as a screening prototype for hospital delirium, which causes fluctu
 
 *The figure above uses simulated data, not real participants.*
 
-> **Research prototype.** Cogniseq is not a medical device and hasn't been clinically validated. It doesn't diagnose delirium. Delirium is diagnosed clinically, using tools such as the CAM, 4AT, or DSM-5 criteria.
-
 ## Features
 
 - Four-button sequence game with a response window that grows with the sequence length
